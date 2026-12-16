@@ -39,7 +39,7 @@ dependencies = [
   "tifffile",
   "imagecodecs",
   "segmentation-models-pytorch >= 0.4.0",
-  "fibsem >= 0.5.1",
+  "fibsem >= 0.5.1, <0.6.0",
   "torch >= 2.7.0",
   "torch >= 2.7.0, <2.9.0 ; platform_system == 'Windows'",
   "torchvision >= 0.22.0",
